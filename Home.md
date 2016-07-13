@@ -1,4 +1,5 @@
 Welcome to the mafiaserver wiki!
+
 tv OS:
 1)/api/tv/create_game - создаёт игру
 input: нет
@@ -47,4 +48,11 @@ output: {'voting': текущее голосование}
 5)/api/tv/wait_for_voting_end - ожидает конца голосования
 input: join_id = короткий код игры
 output: {"result" : "error"} - если голосование ещё не окончилось
-        {"result" : "success"} -
+        {"result" : "success"} - если голосование закончено, но это был день знакомства
+        {"result" : "success"} - {"result": "success", "killed": id убитого пользователя, "winner": какая команда победила, если игра закончена или пустая строка, если игра ещё не закончена}
+
+6)/api/tv/wait_for_mafia_voting_end - ожидание конца голосования мафии
+input: join_id = короткий код игры
+output: {"result" : "error"} - если голосование ещё не окончилось
+        {"result" : "success"} - если голосование закончено, но это был день знакомства
+        {"result" : "success"} - {"result": "success", "killed": id убитого пользователя, "winner": какая команда победила, если игра закончена или пустая строка, если игра ещё не закончена}
