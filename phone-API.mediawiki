@@ -1,0 +1,30 @@
+1)/api/phone/register_user - регистрация пользователя
+;input
+:name = имя пользователя
+:image_url = ссылка на картинку
+;output
+:{"user_id": id пользователя}
+----
+2)/api/phone/join_user_to_game - присоединить пользователя к игре
+;input
+:user_id = id пользователя
+:join_id = короткий код игры
+;output
+:{"result" : "error"} - если что-то не так
+:{"result" : "success"} - если всё в порядке 
+----
+3)/api/phone/check_game_status - этот метод используется для проверки, не началась ли игра
+;input
+:join_id = короткий код игры
+;output
+:{"result" : "error"} - если что-то не так
+:{"result" : "success"} - если всё в порядке 
+----
+4)/api/phone/get_role - возвращает игроку его роль
+;input
+:join_id = короткий код игры
+:user_id = id пользователя
+;output
+:{"result" : "civilian" или "mafia"}
+:{"result" : "error"} - если что-то не так
+----
