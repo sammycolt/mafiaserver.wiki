@@ -28,3 +28,45 @@
 :{"result" : "civilian" или "mafia"}
 :{"result" : "error"} - если что-то не так
 ----
+5)/api/phone/get_vote_list - возвращает список игроков, за которых можно проголосовать
+;input
+:join_id = короткий код игры
+:user_id = id пользователя
+:is_for_mafia_list = должен быть True, если этот список для голосования Мафии и False, для всех остальных
+;output
+:{"result" : список игроков}
+----
+6)/api/phone/finish_introduction - метод, который нужно вызывать при нажатии кнопки окей в день знакомства и в ночь знакомства мафии
+;input
+:join_id = короткий код игры
+;output
+:{"result" : "success"}
+----
+7)/api/phone/waiting_for_night - проверяет, что наступила ночь
+;input
+:join_id = короткий код игры
+;output
+:{"result" : "success"} - если наступила
+:{"result" : "error"} - если нет
+----
+8)/api/phone/waiting_for_day - проверяет, что наступил день
+;input
+:join_id = короткий код игры
+;output
+:{"result" : "success"} - если наступил
+:{"result" : "error"} - если нет
+----
+9)/api/phone/waiting_for_mafia_start_voting - проверяет, что голосование мафии началось
+:input
+;join_id = короткий код игры
+;output
+:{"result" : "success"} - если началось
+:{"result" : "error"} - если нет
+----
+10)/api/phone/vote_for_user_by_id - прошолосовать за убийство пользователя
+:input
+;join_id = короткий код игры
+;user_id = пользователь, который голосует
+;target_user = пользователь, за кого голосуют
+;output
+:{"result" : "success"}
