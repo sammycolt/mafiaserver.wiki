@@ -1,5 +1,3 @@
-== tv OS==
-
 1)/api/tv/create_game - создаёт игру 
 ;input
 :нет 
