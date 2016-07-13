@@ -57,16 +57,16 @@
 :{"result" : "error"} - если нет
 ----
 9)/api/phone/waiting_for_mafia_start_voting - проверяет, что голосование мафии началось
-:input
-;join_id = короткий код игры
+;input
+:join_id = короткий код игры
 ;output
 :{"result" : "success"} - если началось
 :{"result" : "error"} - если нет
 ----
 10)/api/phone/vote_for_user_by_id - прошолосовать за убийство пользователя
-:input
-;join_id = короткий код игры
-;user_id = пользователь, который голосует
-;target_user = пользователь, за кого голосуют
+;input
+:join_id = короткий код игры
+:user_id = пользователь, который голосует
+:target_user = пользователь, за кого голосуют
 ;output
 :{"result" : "success"}
