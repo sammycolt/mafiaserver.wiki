@@ -8,8 +8,7 @@ output: {'joinCode': код для присоединения, 'game_id': дли
 input: game_id = длинный код игры
 output: {'users': [список пользователей со всеми полями]}
 пример ответа:
-{
-  "users": [
+{"users": [
     {
       "id": 1,
       "image_url": "abs",
