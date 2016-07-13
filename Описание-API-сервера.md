@@ -1,6 +1,5 @@
-Welcome to the mafiaserver wiki!
-
 tv OS:
+
 1)/api/tv/create_game - создаёт игру
 input: нет
 output: {'joinCode': код для присоединения, 'game_id': длинный код игры}
